@@ -1,0 +1,22 @@
+# Python virtual environments
+.venv/
+.venv_*/
+venv/
+ENV/
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS / OS metadata
+.DS_Store
+Thumbs.db
+
+# Large raw/intermediate CSV datasets (40+ MB each; app.py loads only models/)
+data/online_retail.csv
+data/clean_retail.csv

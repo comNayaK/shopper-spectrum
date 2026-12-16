@@ -1,0 +1,54 @@
+{
+  "cluster_labels": {
+    "2": "High-Value",
+    "0": "Regular",
+    "1": "Occasional",
+    "3": "At-Risk"
+  },
+  "segment_profiles": {
+    "At-Risk": {
+      "cluster_id": 3,
+      "customers": 1570,
+      "share_pct": 36.32,
+      "recency_mean": 186.83,
+      "recency_median": 183.0,
+      "frequency_mean": 1.31,
+      "frequency_median": 1.0,
+      "monetary_mean": 333.1,
+      "monetary_median": 287.45
+    },
+    "High-Value": {
+      "cluster_id": 2,
+      "customers": 712,
+      "share_pct": 16.47,
+      "recency_mean": 11.99,
+      "recency_median": 8.0,
+      "frequency_mean": 13.56,
+      "frequency_median": 10.0,
+      "monetary_mean": 7598.73,
+      "monetary_median": 3594.66
+    },
+    "Occasional": {
+      "cluster_id": 1,
+      "customers": 848,
+      "share_pct": 19.62,
+      "recency_mean": 19.26,
+      "recency_median": 18.0,
+      "frequency_mean": 2.05,
+      "frequency_median": 2.0,
+      "monetary_mean": 516.65,
+      "monetary_median": 439.83
+    },
+    "Regular": {
+      "cluster_id": 0,
+      "customers": 1193,
+      "share_pct": 27.6,
+      "recency_mean": 69.58,
+      "recency_median": 55.0,
+      "frequency_mean": 4.04,
+      "frequency_median": 4.0,
+      "monetary_mean": 1623.15,
+      "monetary_median": 1312.14
+    }
+  }
+}

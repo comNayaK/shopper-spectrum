@@ -1,0 +1,15 @@
+{
+  "feature_order": [
+    "Recency",
+    "Frequency",
+    "Monetary"
+  ],
+  "log_features": [
+    "Recency",
+    "Frequency",
+    "Monetary"
+  ],
+  "snapshot_date": "2023-12-10 12:50:00",
+  "final_k": 4,
+  "random_state": 42
+}
